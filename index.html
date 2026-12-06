@@ -202,19 +202,19 @@ function burstHearts(x, y) {
         heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
 
         const angle = Math.random() * Math.PI * 2;
-        const distance = window.innerWidth < 768
-            ? 60 + Math.random() * 110
-            : 90 + Math.random() * 190;
+    const distance = window.innerWidth < 768
+    ? 120 + Math.random() * 160
+    : 180 + Math.random() * 240;
 
-        heart.style.left = x + "px";
-        heart.style.top = y + "px";
+// Tao diem xuat phat lech ngau nhien
+heart.style.left = (x + (Math.random() - 0.5) * 36) + "px";
+heart.style.top = (y + (Math.random() - 0.5) * 36) + "px";
         heart.style.fontSize = (16 + Math.random() * 18) + "px";
 
         heart.style.setProperty("--move-x", Math.cos(angle) * distance + "px");
         heart.style.setProperty("--move-y", Math.sin(angle) * distance + "px");
 
-        heart.style.animationDelay = Math.random() * 180 + "ms";
-
+heart.style.animationDelay = Math.random() * 80 + "ms";
         layer.appendChild(heart);
 
         heart.addEventListener("animationend", function() {
@@ -223,11 +223,17 @@ function burstHearts(x, y) {
     }
 }
 
-// BAN TRAI TIM KHI THIEP HIEN XONG
+// BAN TRAI TIM SAU KHI ANH EBE XUAT HIEN 0.5 GIAY
 setTimeout(function() {
-    burstHearts(window.innerWidth / 2, window.innerHeight / 2);
-}, window.innerWidth < 768 ? 7500 : 16800);
-
+    const photo = document.querySelector(".right .box__account .image");
+    if (photo) {
+        const rect = photo.getBoundingClientRect();
+        burstHearts(
+            rect.left + rect.width / 2,
+            rect.top + rect.height / 2
+        );
+    }
+}, window.innerWidth < 768 ? 6500 : 15500);
     var intervalTitle;
     $("#btn__letter").on("click", function(){
                 const rect = this.getBoundingClientRect();

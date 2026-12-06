@@ -891,3 +891,58 @@ animation: showDate 0.5s 4.2s forwards;
         visibility: visible;
     }
 }
+
+/* CAN CHINH O NGAY SINH TREN DIEN THOAI */
+@media screen and (max-width: 768px) {
+    .date__of__birth {
+        width: fit-content !important;
+        padding: 5px 12px !important;
+        margin-top: 25px !important;
+        border-width: 2px;
+    }
+
+    .date__of__birth span {
+        font-size: 1rem !important;
+        margin: 0 4px !important;
+    }
+}
+
+/* CAN DOI BO CUC THIEP CHUC MUNG */
+.letter__border .letter .content__letter .left {
+    width: 38%;
+    flex: 0 0 38%;
+    padding: 1rem;
+}
+
+.letter__border .letter .content__letter .right {
+    width: 62%;
+    flex: 0 0 62%;
+    min-width: 0;
+}
+
+.content__letter .right .text__letter {
+    font-size: 1.2rem;
+    line-height: 1.4;
+    padding: 15px 12px 10px;
+}
+
+/* CAN DOI RIENG TREN DIEN THOAI */
+@media screen and (max-width: 768px) {
+    .letter__border .letter .content__letter .left {
+        width: 32%;
+        flex: 0 0 32%;
+        padding: 5px;
+    }
+
+    .letter__border .letter .content__letter .right {
+        width: 68%;
+        flex: 0 0 68%;
+        min-width: 0;
+    }
+
+    .content__letter .right .text__letter {
+        font-size: 1rem !important;
+        line-height: 1.35;
+        padding: 10px 8px 5px;
+    }
+}

@@ -995,3 +995,7 @@ animation: showDate 0.5s 4.2s forwards;
         padding: 12px 8px 5px !important;
     }
 }
+/* Hien thi xuong dong trong noi dung la thu */
+.content__letter .right .text__letter p {
+    white-space: pre-line;
+}

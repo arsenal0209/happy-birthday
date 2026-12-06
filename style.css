@@ -1261,3 +1261,54 @@ animation: showDate 0.5s 4.2s forwards;
     overflow-wrap: normal !important;
     word-break: normal !important;
 }
+/* STICKER NEN SINH NHAT */
+.bg-stickers {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.bg-sticker {
+    position: absolute;
+    display: block;
+    pointer-events: none;
+    animation: stickerFloat 3.5s ease-in-out infinite;
+    filter: drop-shadow(0 2px 3px rgba(255, 100, 150, 0.2));
+}
+
+.s-heart1 { top: 22%; left: 8%; font-size: 27px; }
+.s-heart2 { bottom: 18%; right: 8%; font-size: 23px; animation-delay: 1s; }
+.s-bow { top: 13%; right: 18%; font-size: 32px; animation-delay: .5s; }
+.s-bear { bottom: 12%; left: 18%; font-size: 35px; animation-delay: 1.2s; }
+.s-cake { top: 48%; right: 4%; font-size: 28px; animation-delay: .8s; }
+.s-candy { bottom: 30%; left: 5%; font-size: 24px; animation-delay: 1.5s; }
+.s-flower { top: 35%; left: 46%; font-size: 23px; animation-delay: .6s; }
+.s-star1 { top: 18%; left: 38%; font-size: 22px; animation: stickerTwinkle 2s infinite; }
+.s-star2 { bottom: 25%; right: 30%; font-size: 20px; animation: stickerTwinkle 2.5s infinite; }
+
+@keyframes stickerFloat {
+    0%, 100% { transform: translateY(0) rotate(-5deg); }
+    50% { transform: translateY(-9px) rotate(5deg); }
+}
+
+@keyframes stickerTwinkle {
+    0%, 100% { opacity: .5; transform: scale(.85); }
+    50% { opacity: 1; transform: scale(1.15); }
+}
+
+/* Dieu chinh sticker tren dien thoai */
+@media screen and (max-width: 768px) {
+    .s-heart1 { top: 18%; left: 3%; }
+    .s-heart2 { bottom: 12%; right: 3%; }
+    .s-bow { top: 12%; right: 5%; font-size: 26px; }
+    .s-bear { bottom: 8%; left: 4%; font-size: 28px; }
+    .s-cake { top: 45%; right: 2%; font-size: 23px; }
+    .s-candy { bottom: 28%; left: 2%; }
+    .s-flower { top: 30%; left: 8%; }
+    .s-star1 { top: 20%; left: 40%; }
+    .s-star2 { bottom: 25%; right: 25%; }
+}

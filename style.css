@@ -1321,12 +1321,6 @@ animation: showDate 0.5s 4.2s forwards;
     justify-content: center !important;
 }
 
-/* Thu nho phan anh ben trong khung */
-.content .right .image img {
-    width: 80% !important;
-    height: 80% !important;
-    object-fit: contain !important;
-}
 
 /* ANH KHONG XUAT HIEN TU DAU */
 .right .box__account .image {
@@ -1370,4 +1364,19 @@ animation: showDate 0.5s 4.2s forwards;
     line-height: 1.35 !important;
     overflow-wrap: normal !important;
     word-break: normal !important;
+}
+
+/* ANH TRON - TRAN KIN KHUNG */
+.right .box__account .image {
+    width: 200px !important;
+    height: 200px !important;
+    border-radius: 50% !important;
+    overflow: hidden !important;
+}
+
+.right .box__account .image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
 }

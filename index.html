@@ -204,7 +204,47 @@ function burstHearts(x, y) {
         layer.className = "heart-burst-layer";
         document.body.appendChild(layer);
     }
+// BAN TIM MINI KHI CHAM NEN
+function burstMiniHearts(x, y) {
+    let layer = document.querySelector(".heart-burst-layer");
 
+    if (!layer) {
+        layer = document.createElement("div");
+        layer.className = "heart-burst-layer";
+        document.body.appendChild(layer);
+    }
+
+    const symbols = ["💗", "💕", "💖", "❤️"];
+
+    for (let i = 0; i < 14; i++) {
+        const heart = document.createElement("span");
+        heart.className = "burst-heart burst-heart-mini";
+        heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+
+        const angle = Math.random() * Math.PI * 2;
+        const distance = 45 + Math.random() * 75;
+
+        heart.style.left = x + "px";
+        heart.style.top = y + "px";
+        heart.style.fontSize = (9 + Math.random() * 8) + "px";
+
+        heart.style.setProperty("--move-x", Math.cos(angle) * distance + "px");
+        heart.style.setProperty("--move-y", Math.sin(angle) * distance + "px");
+
+        layer.appendChild(heart);
+
+        heart.addEventListener("animationend", function() {
+            heart.remove();
+        }, { once: true });
+    }
+}
+
+// CHAM BAT KY VI TRI NAO TREN NEN
+document.addEventListener("pointerdown", function(e) {
+    if (e.target.closest("#btn__letter, .box__letter")) return;
+
+    burstMiniHearts(e.clientX, e.clientY);
+});
     const symbols = ["❤️", "💗", "💖", "💕", "💘", "💞"];
 
     for (let i = 0; i < 28; i++) {

@@ -1312,3 +1312,7 @@ animation: showDate 0.5s 4.2s forwards;
     .s-star1 { top: 20%; left: 40%; }
     .s-star2 { bottom: 25%; right: 25%; }
 }
+/* TIM MINI KHI CHAM NEN */
+.burst-heart-mini {
+    animation: burstHeartFly .9s ease-out forwards !important;
+}

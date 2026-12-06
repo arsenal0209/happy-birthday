@@ -1070,3 +1070,39 @@ animation: showDate 0.5s 4.2s forwards;
         ) scale(0.6) rotate(360deg);
     }
 }
+/* 10 TRAI TIM HONG DAM TRANG TRI KHAP LA THU */
+.content__letter {
+    position: relative;
+}
+
+.letter-heart-deco {
+    position: absolute;
+    z-index: 1;
+    color: #e6004d !important;
+    opacity: 0.65;
+    filter: drop-shadow(0 1px 3px rgba(230, 0, 77, 0.3));
+    pointer-events: none;
+    animation: letterHeartPulse 2s ease-in-out infinite;
+}
+
+.content__letter > .left,
+.content__letter > .right {
+    position: relative;
+    z-index: 2;
+}
+
+.h1  { top: 8%; left: 5%; font-size: 22px; transform: rotate(-15deg); }
+.h2  { top: 24%; left: 35%; font-size: 16px; animation-delay: .3s; }
+.h3  { top: 10%; right: 7%; font-size: 25px; animation-delay: .6s; }
+.h4  { top: 48%; left: 8%; font-size: 18px; animation-delay: .9s; }
+.h5  { top: 38%; right: 12%; font-size: 21px; animation-delay: .5s; }
+.h6  { bottom: 15%; left: 5%; font-size: 25px; animation-delay: .8s; }
+.h7  { bottom: 8%; left: 43%; font-size: 17px; animation-delay: .4s; }
+.h8  { bottom: 22%; right: 8%; font-size: 23px; animation-delay: 1s; }
+.h9  { top: 68%; left: 48%; font-size: 15px; animation-delay: .7s; }
+.h10 { top: 18%; left: 65%; font-size: 18px; animation-delay: .2s; }
+
+@keyframes letterHeartPulse {
+    0%, 100% { scale: 1; }
+    50% { scale: 1.2; }
+}

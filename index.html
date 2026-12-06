@@ -238,7 +238,7 @@ setTimeout(function() {
     $("#btn__letter").on("click", function(){
                 const rect = this.getBoundingClientRect();
         burstHearts(rect.left + rect.width / 2, rect.top + rect.height / 2);
-        $(".box__letter").slideDown()
+$(".box__letter").css("display", "block");
         setTimeout(function(){
             $(".letter__border").slideDown();
         },1000)
@@ -296,10 +296,9 @@ $(".close").on("click", function(){
         item.classList.remove("animation");
     });
 
-    // An toan bo hop thu, ca nen toi va nen giay
-    $(".box__letter").stop(true, true).hide();
+    const letterBox = document.querySelector(".box__letter");
+    letterBox.style.setProperty("display", "none", "important");
 });
-
 
     //mobile
 

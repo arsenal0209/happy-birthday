@@ -1165,3 +1165,67 @@ animation: showDate 0.5s 4.2s forwards;
     0%, 100% { transform: scale(1); }
     50% { transform: scale(1.2); }
 }
+/* CHINH LA THU LIEN MACH */
+.letter__border .letter .content__letter {
+    display: block !important;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Lop trang tri trai tim */
+.letter__border .letter .content__letter > .left {
+    position: absolute !important;
+    inset: 0;
+    width: 100% !important;
+    height: 100%;
+    padding: 0 !important;
+    border: none !important;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Noi dung thu */
+.letter__border .letter .content__letter > .right {
+    position: relative !important;
+    width: 100% !important;
+    min-width: 0;
+    padding: 0 25px !important;
+    box-sizing: border-box;
+    z-index: 2;
+}
+
+/* Can deu le trai va phai */
+.content__letter .right .text__letter {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 15px 0 !important;
+    font-size: 1.8rem !important;
+    line-height: 1.45 !important;
+    margin-top: 20px !important;
+}
+
+.content__letter .right .text__letter p {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* Nut X luon nam tren cung */
+.letter__border .close {
+    z-index: 100 !important;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .letter__border .letter .content__letter > .right {
+        padding: 0 20px !important;
+    }
+
+    .content__letter .right .text__letter {
+        font-size: 1.8rem !important;
+        line-height: 1.4 !important;
+        margin-top: 20px !important;
+    }
+}

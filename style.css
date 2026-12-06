@@ -999,3 +999,39 @@ animation: showDate 0.5s 4.2s forwards;
 .content__letter .right .text__letter p {
     white-space: pre-line;
 }
+
+/* HIEU UNG TRAI TIM BAN TUNG TOE */
+.heart-burst-layer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 30;
+}
+
+.burst-heart {
+    position: absolute;
+    display: block;
+    line-height: 1;
+    transform: translate(-50%, -50%);
+    animation: burstHeartFly 1.7s ease-out forwards;
+    will-change: transform, opacity;
+}
+
+@keyframes burstHeartFly {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.2);
+    }
+    12% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.2);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(
+            calc(-50% + var(--move-x)),
+            calc(-50% + var(--move-y))
+        ) scale(0.6) rotate(360deg);
+    }
+}

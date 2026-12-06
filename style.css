@@ -989,7 +989,7 @@ animation: showDate 0.5s 4.2s forwards;
 /* TANG CO CHU VA TAO KHOANG CACH VOI STICKER */
 @media screen and (max-width: 768px) {
     .content__letter .right .text__letter {
-        font-size: 1.5rem !important;
+        font-size: 1.6rem !important;
         line-height: 1.4 !important;
         margin-top: 20px !important;
         padding: 12px 8px 5px !important;

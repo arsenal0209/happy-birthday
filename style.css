@@ -1242,3 +1242,22 @@ animation: showDate 0.5s 4.2s forwards;
         line-height: 1.45 !important;
     }
 }
+
+/* CAN CHINH NOI DUNG THU - HAN CHE XUONG DONG */
+.letter__border .letter .content__letter > .right {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+}
+
+.letter__border .letter .content__letter .right .text__letter {
+    width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.letter__border .letter .content__letter .right .text__letter p {
+    font-size: 1.3rem !important;
+    line-height: 1.5 !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+}

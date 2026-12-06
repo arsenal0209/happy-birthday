@@ -696,9 +696,16 @@ body {
     .title .hat img{
         width: 85px;
     }
-    .date__of__birth, .balloon_one, .balloon_two{
-        display: none;
-    }
+.balloon_one, .balloon_two{
+    display: none;
+}
+    .date__of__birth{
+    display: flex !important;
+    position: relative;
+    z-index: 1;
+    transform: none;
+    margin-top: 25px;
+}
     .btn{
         position: absolute;
         bottom: -100px;
@@ -743,7 +750,7 @@ body {
         font-size: 0.5rem;
     }
     .content .right .day, .content .right .month{
-        display: block;
+display: none !important;
         /* transform: scale(0); */
         outline: none;
     }

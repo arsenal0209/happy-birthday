@@ -279,16 +279,24 @@ $(".box__letter").css("display", "block");
         },6000)
     })
 $(".close").on("click", function(){
+
+    // Dong hop thu ngay lap tuc
+    const letterBox = document.querySelector(".box__letter");
+    letterBox.style.setProperty("display", "none", "important");
+
+    // Dung cac hieu ung dang chay
     clearInterval(intervalContent);
     clearInterval(intervalTitle);
 
+    // Xoa noi dung cu
     document.querySelector(".title__letter").textContent = "";
     text__letter.textContent = "";
 
+    // Dat lai vi tri chu
     currentIndexLetter = 0;
     currentIndexTitle = 0;
 
-    document.querySelector("#heart__letter").classList.remove("animationOp");
+    // Xoa cac hieu ung trang tri
     document.querySelector(".love__img").classList.remove("animationOp");
     document.querySelector("#mewmew").classList.remove("animationOp");
 
@@ -296,10 +304,7 @@ $(".close").on("click", function(){
         item.classList.remove("animation");
     });
 
-    const letterBox = document.querySelector(".box__letter");
-    letterBox.style.setProperty("display", "none", "important");
 });
-
     //mobile
 
     function mobile(){

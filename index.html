@@ -278,21 +278,27 @@ setTimeout(function() {
             },50)
         },6000)
     })
-    $(".close").on("click", function(){
-        clearInterval(intervalContent)
-        document.querySelector(".title__letter").textContent = "";
-        text__letter.textContent = "";
-        currentIndexLetter = 0
-        currentIndexTitle = 0
-        document.querySelector("#heart__letter").classList.remove("animationOp");
-        document.querySelector(".love__img").classList.remove("animationOp");
-        document.querySelector("#mewmew").classList.remove("animationOp");
-        document.querySelectorAll(".heart").forEach((item)=>{
-                item.classList.remove("animation")
-            })
-        $(".box__letter").slideUp();
-        $(".letter__border").slideUp();
-    })
+$(".close").on("click", function(){
+    clearInterval(intervalContent);
+    clearInterval(intervalTitle);
+
+    document.querySelector(".title__letter").textContent = "";
+    text__letter.textContent = "";
+
+    currentIndexLetter = 0;
+    currentIndexTitle = 0;
+
+    document.querySelector("#heart__letter").classList.remove("animationOp");
+    document.querySelector(".love__img").classList.remove("animationOp");
+    document.querySelector("#mewmew").classList.remove("animationOp");
+
+    document.querySelectorAll(".heart").forEach((item) => {
+        item.classList.remove("animation");
+    });
+
+    // An toan bo hop thu, ca nen toi va nen giay
+    $(".box__letter").stop(true, true).hide();
+});
 
 
     //mobile

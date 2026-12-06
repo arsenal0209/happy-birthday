@@ -1316,3 +1316,58 @@ animation: showDate 0.5s 4.2s forwards;
 .burst-heart-mini {
     animation: burstHeartFly .9s ease-out forwards !important;
 }
+/* SUA ANH DAI DIEN */
+.content .right .image {
+    justify-content: center !important;
+}
+
+/* Thu nho phan anh ben trong khung */
+.content .right .image img {
+    width: 80% !important;
+    height: 80% !important;
+    object-fit: contain !important;
+}
+
+/* ANH KHONG XUAT HIEN TU DAU */
+.right .box__account .image {
+    opacity: 0;
+}
+
+/* Hien anh mot lan sau 4 giay tren dien thoai */
+@media screen and (max-width: 768px) {
+    .right .box__account .image {
+        animation: photoReveal 1.5s 4s forwards !important;
+        transform: none !important;
+    }
+}
+
+@keyframes photoReveal {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+/* CAN NOI DUNG THU GAN TIEU DE HON */
+.letter__border .letter .content__letter {
+    padding-top: 0 !important;
+}
+
+.letter__border .letter .content__letter > .right {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+}
+
+.letter__border .letter .content__letter .right .text__letter {
+    margin-top: 0 !important;
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+}
+
+.letter__border .letter .content__letter .right .text__letter p {
+    font-size: 1.2rem !important;
+    line-height: 1.35 !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+}

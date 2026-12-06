@@ -1106,3 +1106,62 @@ animation: showDate 0.5s 4.2s forwards;
     0%, 100% { scale: 1; }
     50% { scale: 1.2; }
 }
+
+/* MOT LA THU LIEN MACH - TRAI TIM RAI KHAP THU */
+.letter__border .letter .content__letter {
+    display: block !important;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.letter__border .letter .content__letter > .left {
+    position: absolute !important;
+    inset: 0;
+    width: 100% !important;
+    height: 100%;
+    padding: 0 !important;
+    border-right: none !important;
+    flex: none !important;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.content__letter .left #heart__letter {
+    display: none !important;
+}
+
+.letter__border .letter .content__letter > .right {
+    position: relative;
+    width: 100% !important;
+    height: 100%;
+    min-width: 0;
+    z-index: 2;
+}
+
+/* 10 trai tim rải tren toan bo mat thu */
+.letter-heart-deco {
+    position: absolute;
+    color: #e6004d !important;
+    opacity: 0.7;
+    font-size: 21px;
+    pointer-events: none;
+    animation: letterHeartPulse 2s ease-in-out infinite;
+}
+
+.h1  { top: 8%; left: 8%; font-size: 23px; }
+.h2  { top: 18%; left: 48%; font-size: 17px; animation-delay: .4s; }
+.h3  { top: 12%; right: 8%; font-size: 25px; animation-delay: .7s; }
+.h4  { top: 42%; left: 5%; font-size: 18px; animation-delay: .2s; }
+.h5  { top: 35%; right: 9%; font-size: 22px; animation-delay: .8s; }
+.h6  { bottom: 25%; left: 18%; font-size: 24px; animation-delay: .5s; }
+.h7  { bottom: 12%; left: 52%; font-size: 17px; animation-delay: .9s; }
+.h8  { bottom: 18%; right: 7%; font-size: 23px; animation-delay: .3s; }
+.h9  { top: 65%; left: 42%; font-size: 16px; animation-delay: .6s; }
+.h10 { top: 78%; right: 35%; font-size: 20px; animation-delay: 1s; }
+
+@keyframes letterHeartPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}

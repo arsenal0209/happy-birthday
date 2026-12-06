@@ -178,8 +178,55 @@
     },4200)
 
     var intervalContent;
+    
+// TAO HIEU UNG TRAI TIM BAN TUNG TOE
+function burstHearts(x, y) {
+    let layer = document.querySelector(".heart-burst-layer");
+
+    if (!layer) {
+        layer = document.createElement("div");
+        layer.className = "heart-burst-layer";
+        document.body.appendChild(layer);
+    }
+
+    const symbols = ["❤️", "💗", "💖", "💕", "💘", "💞"];
+
+    for (let i = 0; i < 28; i++) {
+        const heart = document.createElement("span");
+        heart.className = "burst-heart";
+        heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+
+        const angle = Math.random() * Math.PI * 2;
+        const distance = window.innerWidth < 768
+            ? 60 + Math.random() * 110
+            : 90 + Math.random() * 190;
+
+        heart.style.left = x + "px";
+        heart.style.top = y + "px";
+        heart.style.fontSize = (16 + Math.random() * 18) + "px";
+
+        heart.style.setProperty("--move-x", Math.cos(angle) * distance + "px");
+        heart.style.setProperty("--move-y", Math.sin(angle) * distance + "px");
+
+        heart.style.animationDelay = Math.random() * 180 + "ms";
+
+        layer.appendChild(heart);
+
+        heart.addEventListener("animationend", function() {
+            heart.remove();
+        }, { once: true });
+    }
+}
+
+// BAN TRAI TIM KHI THIEP HIEN XONG
+setTimeout(function() {
+    burstHearts(window.innerWidth / 2, window.innerHeight / 2);
+}, window.innerWidth < 768 ? 7500 : 16800);
+
     var intervalTitle;
     $("#btn__letter").on("click", function(){
+                const rect = this.getBoundingClientRect();
+        burstHearts(rect.left + rect.width / 2, rect.top + rect.height / 2);
         $(".box__letter").slideDown()
         setTimeout(function(){
             $(".letter__border").slideDown();
